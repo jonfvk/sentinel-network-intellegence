@@ -8,7 +8,7 @@ Advance when the apprentice demonstrates the prerequisites and acceptance criter
 
 ### DEV-001 — Repository initialization and DNS probe
 
-- **Status.** In progress. The scaffold and Codex-assisted DNS implementation exist. Local and mocked checks passed. Apprentice verification and a successful public hostname lookup are pending.
+- **Status.** In progress. The scaffold and Codex-assisted DNS implementation exist. Local and mocked checks passed. The apprentice demonstrated both live lookup outcomes. The resolver and timing walkthrough remains pending.
 - **Business justification.** Measure whether a hostname resolves and how long the OS resolver takes.
 - **Technical requirements.** Define a structured result with hostname, IPv4/IPv6 addresses, outcome, elapsed milliseconds, UTC timestamp and useful error information. Use the OS resolver and a monotonic performance timer. Create and activate a local virtual environment.
 - **Learning objectives.** Distinguish resolver behavior from authoritative DNS and elapsed time from wall-clock time.

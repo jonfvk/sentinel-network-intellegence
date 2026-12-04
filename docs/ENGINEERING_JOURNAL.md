@@ -20,3 +20,10 @@
 - **Resolution.** Local success and graceful failure were verified. Public success and runtime compatibility with the declared minimum remain pending.
 - **Lesson to demonstrate.** Explain what the OS resolver can include in its measurement and why timing and UTC timestamps use different clocks.
 - **Remaining questions.** Does GitHub resolve from the apprentice’s regular terminal, and which Python interpreter will be used for later tickets?
+
+## 2026-12-04 — DEV-001 apprentice smoke checks
+
+- **Apprentice attempt.** Ran `python src/sentinel/probes/dns.py github.com` and `python src/sentinel/probes/dns.py sentinel-hour-one.invalid.` from the new clone using the active environment. No apprentice code change was reported.
+- **Observed outputs.** GitHub returned `140.82.114.4`, success and a UTC timestamp in 76.115 ms. The absolute .invalid name returned failure, an empty address list and resolver error 8 in 3.094 ms.
+- **Codex assistance.** Reviewed the supplied results and updated the project state and handoff. No additional probe tests were run.
+- **Resolution and remaining questions.** Both live result paths were demonstrated. Explain OS resolver behavior, caching and timing before starting DEV-002. The reported Python 3.10.5 environment remains below the project metadata minimum.
