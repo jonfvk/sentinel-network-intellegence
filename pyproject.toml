@@ -1,0 +1,6 @@
+[project]
+name = "sentinel-network-intelligence"
+version = "0.1.0"
+description = "Network intelligence and availability monitoring apprenticeship"
+readme = "README.md"
+requires-python = ">=3.11"

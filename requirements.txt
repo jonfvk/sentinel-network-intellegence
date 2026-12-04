@@ -1,0 +1,2 @@
+# DEV-001 uses the Python standard library.
+# Add pinned pip dependencies when an active ticket requires them.
